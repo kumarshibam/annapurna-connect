@@ -105,7 +105,7 @@ export default function Footer() {
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-600">
               <PhoneCall className="w-3.5 h-3.5" /> 24/7 India Disaster Helpline
             </div>
-            <p className="text-sm font-bold text-slate-900">1800-112-408 (Toll-Free India)</p>
+            <p className="text-sm font-bold text-slate-900">011-24363260 (Toll-Free India)</p>
             <p className="text-xs text-slate-600 flex items-start gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-orange-600 shrink-0 mt-0.5" />
               Active in Odisha, Andhra Pradesh, Tamil Nadu, Kerala, Assam &amp; partner NGOs nationwide.
