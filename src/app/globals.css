@@ -1,67 +1,35 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
-/* ==========================================================================
-ANNAPURNA CONNECT — STRICTLY LIGHT MODE DESIGN SYSTEM
-Shared across all 7 pages of the application.
-========================================================================== */
-
-:root {
---bg-canvas: #fafafa;
---ink-primary: #0f172a;
---ink-muted: #475569;
---accent-food: #ea580c;
---accent-relief: #059669;
-}
-
-html {
-scroll-behavior: smooth;
-}
-
-body {
-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-color: var(--ink-primary);
-background:
-radial-gradient(circle at 12% 8%, rgba(251, 146, 60, 0.09), transparent 36%),
-radial-gradient(circle at 88% 14%, rgba(16, 185, 129, 0.08), transparent 38%),
-radial-gradient(circle at 50% 85%, rgba(249, 115, 22, 0.05), transparent 45%),
-#fafafa;
-min-height: 100vh;
-overflow-x: hidden;
--webkit-font-smoothing: antialiased;
-}
-
-/* Frosted Light-Glass Card Surface */
+/* Smooth, jerk-free GPU compositing for glass cards on iPadOS & mobile Safari */
 .glass-card {
 background: rgba(255, 255, 255, 0.78);
-backdrop-filter: blur(20px);
--webkit-backdrop-filter: blur(20px);
-border: 1px solid rgba(255, 255, 255, 0.92);
-box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+-webkit-backdrop-filter: blur(16px);
+backdrop-filter: blur(16px);
+border: 1px solid rgba(255, 255, 255, 0.85);
+box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.06);
+transform: translate3d(0, 0, 0);
+-webkit-transform: translate3d(0, 0, 0);
+backface-visibility: hidden;
+-webkit-backface-visibility: hidden;
+will-change: transform, opacity;
 }
 
-/* Frosted Light-Glass Input Field */
 .glass-input {
-background: rgba(255, 255, 255, 0.88);
-backdrop-filter: blur(12px);
--webkit-backdrop-filter: blur(12px);
-border: 1px solid rgba(226, 232, 240, 0.85);
+background: rgba(255, 255, 255, 0.9);
+border: 1px solid rgba(203, 213, 225, 0.85);
 color: #0f172a;
-transition: all 0.2s ease;
-}
-
-.glass-input::placeholder {
-color: #94a3b8;
+transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .glass-input:focus {
 outline: none;
-border-color: #f97316;
-box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+border-color: #ea580c;
+box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.14);
 }
 
-/* Custom Text Selection */
-::selection {
-background-color: #ffedd5;
-color: #7c2d12;
+/* Prevent sticky hover-lift snapping when scrolling with finger on iPad / touch screens */
+@media (hover: none) and (pointer: coarse) {
+.glass-card {
+transition: background-color 0.2s ease !important;
+}
 }
