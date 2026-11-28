@@ -1,4 +1,4 @@
-# 🍛 Annapurna Connect — Pure Veg Surplus Food Rescue & Disaster Relief Grid
+# 🥗 Annapurna Connect — Pure Veg Surplus Food Rescue & Disaster Relief Grid
 
 ![Next.js](https://img.shields.io/badge/Next.js-16_App_Router-black?logo=next.js)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas_%26_Mongoose-47A248?logo=mongodb&logoColor=white)
